@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de Gestión Comercial JK, una propuesta para administrar inventario, clientes y ventas.">
+    <title>Sistema de Gestión Comercial JK</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f7fa;
+            color: #263238;
+        }
+
+        header {
+            background: linear-gradient(135deg, #123047, #176b87);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background-color: #102a3a;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            display: inline-block;
+            padding: 5px;
+        }
+
+        nav a:hover {
+            color: #48e0cf;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        section h2 {
+            color: #176b87;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #16b8a6;
+            padding-bottom: 8px;
+        }
+
+        section h3 {
+            color: #123047;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .presentacion {
+            text-align: center;
+            padding: 45px 30px;
+        }
+
+        .presentacion p {
+            text-align: center;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: #16a899;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 7px;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background-color: #117c73;
+        }
+
+        .imagen-empresa {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        .lista-servicios {
+            padding-left: 25px;
+        }
+
+        .lista-servicios li {
+            margin-bottom: 12px;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            max-width: 750px;
+            margin: 25px auto 0;
+            aspect-ratio: 16 / 9;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        .contact-list {
+            padding-left: 25px;
+        }
+
+        .contact-list li {
+            margin-bottom: 12px;
+        }
+
+        a {
+            color: #176b87;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            background-color: #176b87;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: #16b8a6;
+            transform: translateY(-3px);
+        }
+
+        aside {
+            background-color: #e3f3f5;
+            border-left: 5px solid #16a899;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        aside h2 {
+            color: #176b87;
+            margin-bottom: 12px;
+        }
+
+        aside ul {
+            padding-left: 25px;
+        }
+
+        aside li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #102a3a;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.7rem;
+            }
+
+            nav a {
+                margin: 5px 8px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            main {
+                padding: 0 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistema de Gestión Comercial JK</h1>
+        <p>Plataforma web para administrar inventario, clientes y ventas en línea.</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio" class="presentacion">
+            <article>
+                <h2>Bienvenidos a JK Comercial</h2>
+                <p>
+                    Te damos la bienvenida a nuestro proyecto Sistema de Gestión
+                    Comercial JK, una propuesta tecnológica orientada a facilitar
+                    la administración de los negocios mediante herramientas
+                    digitales sencillas y organizadas.
+                </p>
+                <p>
+                    Nuestro objetivo es contribuir al control de productos,
+                    clientes y ventas, optimizando las actividades comerciales
+                    y apoyando la toma de decisiones.
+                </p>
+                <a href="#servicios" class="boton">Conoce nuestros servicios</a>
+            </article>
+        </section>
+
+        <section id="quienes-somos">
+            <article>
+                <h2>¿Quiénes Somos?</h2>
+
+                <p>
+                    JK Comercial es una propuesta de desarrollo tecnológico
+                    enfocada en crear soluciones digitales para mejorar la
+                    administración de pequeños y medianos negocios. Nuestro
+                    proyecto busca facilitar las actividades comerciales
+                    mediante una plataforma web que permita organizar la
+                    información de manera clara, práctica y accesible.
+                </p>
+
+                <p>
+                    La idea surge de la necesidad de contar con herramientas
+                    que ayuden a controlar los productos disponibles, registrar
+                    clientes y llevar un seguimiento de las ventas. De esta
+                    manera, se busca reducir los errores en el manejo de la
+                    información y ahorrar tiempo en las tareas diarias.
+                </p>
+
+                <p>
+                    Nuestro compromiso es impulsar el uso de la tecnología
+                    como apoyo para los emprendimientos y negocios, ofreciendo
+                    una propuesta que pueda adaptarse a sus necesidades y
+                    contribuir a una mejor organización comercial.
+                </p>
+
+                <img
+                    class="imagen-empresa"
+                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80"
+                    alt="Persona trabajando en una computadora con información comercial">
+            </article>
+        </section>
+
+        <section id="servicios">
+            <article>
+                <h2>Nuestros Servicios</h2>
+
+                <p>
+                    El Sistema de Gestión Comercial JK contempla las siguientes
+                    funciones para apoyar la administración de un negocio:
+                </p>
+
+                <ul class="lista-servicios">
+                    <li>
+                        <strong>Gestión de inventario:</strong>
+                        Permite organizar los productos y controlar las
+                        existencias disponibles.
+                    </li>
+
+                    <li>
+                        <strong>Registro de clientes:</strong>
+                        Facilita el almacenamiento y consulta de información
+                        de los clientes.
+                    </li>
+
+                    <li>
+                        <strong>Control de ventas:</strong>
+                        Ayuda a registrar las operaciones comerciales realizadas.
+                    </li>
+
+                    <li>
+                        <strong>Administración de productos:</strong>
+                        Permite mantener organizada la información de los
+                        productos, sus precios y características.
+                    </li>
+
+                    <li>
+                        <strong>Consulta de información:</strong>
+                        Facilita el acceso a los datos registrados para
+                        mantener un mejor control del negocio.
+                    </li>
+
+                    <li>
+                        <strong>Organización comercial:</strong>
+                        Contribuye a mejorar los procesos administrativos
+                        mediante el uso de herramientas digitales.
+                    </li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Conoce más sobre la gestión comercial</h3>
+                <p>
+                    El siguiente video permite complementar la información
+                    sobre el uso de herramientas digitales en los negocios.
+                </p>
+
+                <div class="video-container">
+                    <iframe
+                        src="https://www.youtube.com/embed/M7lc1UVf-VE"
+                        title="Video sobre gestión comercial"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <article>
+                <h2>Contacto</h2>
+
+                <p>
+                    Si deseas conocer más sobre nuestra propuesta de gestión
+                    comercial, puedes comunicarte con nosotros a través de
+                    los siguientes medios.
+                </p>
+
+                <ul class="contact-list">
+                    <li>
+                        <strong>Correo electrónico:</strong>
+                        <a href="mailto:jess_servicio@gmail.com">
+                            jess_servicio@gmail.com
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>Teléfono:</strong>
+                        <a href="tel:+593991211223">
+                            +593 99 121 1223
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>Dirección:</strong>
+                        Puerto Francisco de Orellana, Ecuador.
+                    </li>
+                </ul>
+
+                <h3 style="margin-top: 30px;">
+                    Síguenos en nuestras redes sociales
+                </h3>
+
+                <p>
+                    Conoce más sobre nuestro proyecto y mantente informado
+                    a través de nuestras redes sociales.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">Instagram</a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </article>
+        </section>
+
+        <aside>
+            <h2>Información Complementaria</h2>
+
+            <p>
+                La implementación de herramientas digitales permite mejorar
+                la organización de los negocios y facilita el acceso a la
+                información necesaria para realizar las actividades comerciales.
+            </p>
+
+            <p><strong>Beneficios de nuestra propuesta:</strong></p>
+
+            <ul>
+                <li>Mejor organización de la información.</li>
+                <li>Control de productos y existencias.</li>
+                <li>Registro ordenado de clientes y ventas.</li>
+                <li>Facilidad para consultar datos comerciales.</li>
+                <li>Apoyo en la administración del negocio.</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p><strong>Sistema de Gestión Comercial JK</strong></p>
+        <p>Desarrollado por: Jessica Kukush</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+        <p>Universidad Estatal Amazónica</p>
+        <p>© 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
