@@ -1,30 +1,359 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <meta name="description" content="Sistema de Gestión Comercial JK, una propuesta para administrar inventario, clientes y ventas.">
+    <title>Sistema de Gestión Comercial JK</title>
+
+    <!-- Bootstrap 5 CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Archivo externo de estilos CSS3 -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Sistema de Gestión Comercial JK</h1>
+    <!-- HEADER -->
+    <header class="hero-header text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-2">Sistema de Gestión Comercial JK</h1>
+            <p class="lead mb-0">Plataforma web para administrar inventario, clientes y ventas en línea.</p>
+        </div>
+    </header>
 
-    <h2>Plataforma web para administrar inventario, clientes y ventas en línea</h2>
+    <!-- NAV RESPONSIVO CON BOOTSTRAP -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">JK Comercial</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-    <h3>Desarrollado por Jessica Kukush</h3>
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                <ul class="navbar-nav text-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#quienes-somos">Quiénes Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-    <p>
-        Bienvenidos a mi primera página web.
-        En este proyecto aprenderé a crear aplicaciones web
-        utilizando HTML y herramientas de desarrollo.
-    </p>
+    <!-- MAIN -->
+    <main class="container my-4">
 
-    <p>
-        El objetivo de este sistema es facilitar la organización
-        de productos, el registro de clientes y el control de ventas
-        mediante una plataforma web.
-    </p>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="seccion-card text-center p-4 p-md-5 m-3 mx-0">
+            <article>
+                <h2 class="titulo-seccion mb-3">Bienvenidos a JK Comercial</h2>
+                <p class="mx-auto texto-inicio">
+                    Te damos la bienvenida a nuestro proyecto Sistema de Gestión
+                    Comercial JK, una propuesta tecnológica orientada a facilitar
+                    la administración de los negocios mediante herramientas
+                    digitales sencillas y organizadas.
+                </p>
+                <p class="mx-auto texto-inicio">
+                    Nuestro objetivo es contribuir al control de productos,
+                    clientes y ventas, optimizando las actividades comerciales
+                    y apoyando la toma de decisiones.
+                </p>
+                <a href="#servicios" class="btn btn-jk btn-lg mt-3 px-4">
+                    <i class="bi bi-arrow-down-circle me-2"></i>Conoce nuestros servicios
+                </a>
+            </article>
+        </section>
 
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="seccion-card p-4 m-3 mx-0">
+            <article>
+                <h2 class="titulo-seccion mb-4">¿Quiénes Somos?</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-6">
+                        <p class="texto-justificado">
+                            JK Comercial es una propuesta de desarrollo tecnológico
+                            enfocada en crear soluciones digitales para mejorar la
+                            administración de pequeños y medianos negocios. Nuestro
+                            proyecto busca facilitar las actividades comerciales
+                            mediante una plataforma web que permita organizar la
+                            información de manera clara, práctica y accesible.
+                        </p>
+                        <p class="texto-justificado">
+                            La idea surge de la necesidad de contar con herramientas
+                            que ayuden a controlar los productos disponibles, registrar
+                            clientes y llevar un seguimiento de las ventas. De esta
+                            manera, se busca reducir los errores en el manejo de la
+                            información y ahorrar tiempo en las tareas diarias.
+                        </p>
+                        <p class="texto-justificado mb-0">
+                            Nuestro compromiso es impulsar el uso de la tecnología
+                            como apoyo para los emprendimientos y negocios, ofreciendo
+                            una propuesta que pueda adaptarse a sus necesidades y
+                            contribuir a una mejor organización comercial.
+                        </p>
+                    </div>
+                    <div class="col-12 col-lg-6 text-center">
+                        <img
+                            class="img-fluid rounded-3 shadow-sm imagen-empresa"
+                            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80"
+                            alt="Persona trabajando en una computadora con información comercial">
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECCIÓN SERVICIOS CON TARJETAS BOOTSTRAP -->
+        <section id="servicios" class="seccion-card p-4 m-3 mx-0">
+            <article>
+                <h2 class="titulo-seccion mb-3">Nuestros Servicios</h2>
+                <p class="mb-4">
+                    El Sistema de Gestión Comercial JK contempla las siguientes
+                    funciones para apoyar la administración de un negocio:
+                </p>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 servicio-card p-3">
+                            <div class="card-body text-center">
+                                <i class="bi bi-box-seam icono-servicio"></i>
+                                <h3 class="card-title h5 mt-3">Gestión de inventario</h3>
+                                <p class="card-text">
+                                    Permite organizar los productos y controlar las
+                                    existencias disponibles.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 servicio-card p-3">
+                            <div class="card-body text-center">
+                                <i class="bi bi-people icono-servicio"></i>
+                                <h3 class="card-title h5 mt-3">Registro de clientes</h3>
+                                <p class="card-text">
+                                    Facilita el almacenamiento y consulta de información
+                                    de los clientes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 servicio-card p-3">
+                            <div class="card-body text-center">
+                                <i class="bi bi-cart-check icono-servicio"></i>
+                                <h3 class="card-title h5 mt-3">Control de ventas</h3>
+                                <p class="card-text">
+                                    Ayuda a registrar las operaciones comerciales realizadas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 servicio-card p-3">
+                            <div class="card-body text-center">
+                                <i class="bi bi-tags icono-servicio"></i>
+                                <h3 class="card-title h5 mt-3">Administración de productos</h3>
+                                <p class="card-text">
+                                    Permite mantener organizada la información de los
+                                    productos, sus precios y características.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 servicio-card p-3">
+                            <div class="card-body text-center">
+                                <i class="bi bi-search icono-servicio"></i>
+                                <h3 class="card-title h5 mt-3">Consulta de información</h3>
+                                <p class="card-text">
+                                    Facilita el acceso a los datos registrados para
+                                    mantener un mejor control del negocio.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 servicio-card p-3">
+                            <div class="card-body text-center">
+                                <i class="bi bi-graph-up-arrow icono-servicio"></i>
+                                <h3 class="card-title h5 mt-3">Organización comercial</h3>
+                                <p class="card-text">
+                                    Contribuye a mejorar los procesos administrativos
+                                    mediante el uso de herramientas digitales.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- VIDEO -->
+            <article class="mt-5">
+                <h3 class="subtitulo-seccion text-center mb-2">Conoce más sobre la gestión comercial</h3>
+                <p class="text-center mb-4">
+                    El siguiente video permite complementar la información
+                    sobre el uso de herramientas digitales en los negocios.
+                </p>
+
+                <div class="video-container mx-auto shadow-sm">
+                    <iframe
+                        src="https://www.youtube.com/embed/M7lc1UVf-VE"
+                        title="Video sobre gestión comercial"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECCIÓN CONTACTO CON FORMULARIO Y REDES -->
+        <section id="contacto" class="seccion-card p-4 m-3 mx-0">
+            <article>
+                <h2 class="titulo-seccion mb-4">Contacto</h2>
+
+                <div class="row g-4">
+                    <!-- Columna izquierda: Datos y botones -->
+                    <div class="col-12 col-lg-5">
+                        <p class="texto-justificado">
+                            Si deseas conocer más sobre nuestra propuesta de gestión
+                            comercial, puedes comunicarte con nosotros a través de
+                            los siguientes medios o enviarnos un mensaje mediante el formulario.
+                        </p>
+
+                        <ul class="list-unstyled contact-list mt-3">
+                            <li class="mb-3">
+                                <i class="bi bi-envelope-fill me-2 icono-contacto"></i>
+                                <strong>Correo:</strong>
+                                <a href="mailto:jess_servicio@gmail.com">jess_servicio@gmail.com</a>
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-telephone-fill me-2 icono-contacto"></i>
+                                <strong>Teléfono:</strong>
+                                <a href="tel:+593991211223">+593 99 121 1223</a>
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-geo-alt-fill me-2 icono-contacto"></i>
+                                <strong>Dirección:</strong>
+                                Puerto Francisco de Orellana, Ecuador.
+                            </li>
+                        </ul>
+
+                        <h3 class="h5 subtitulo-seccion mt-4">Síguenos en nuestras redes sociales</h3>
+                        <p class="small text-muted">
+                            Conoce más sobre nuestro proyecto y mantente informado.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                               class="btn btn-social">
+                                <i class="bi bi-facebook me-1"></i>Facebook
+                            </a>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                               class="btn btn-social">
+                                <i class="bi bi-instagram me-1"></i>Instagram
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                               class="btn btn-social">
+                                <i class="bi bi-linkedin me-1"></i>LinkedIn
+                            </a>
+                            <a href="mailto:jess_servicio@gmail.com" class="btn btn-jk">
+                                <i class="bi bi-envelope me-1"></i>Correo
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha: Formulario de contacto -->
+                    <div class="col-12 col-lg-7">
+                        <div class="card p-4 border-0 bg-light rounded-3">
+                            <h3 class="h5 subtitulo-seccion mb-3">Envíanos un mensaje</h3>
+                            <form action="#" method="post">
+                                <div class="mb-3">
+                                    <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre"
+                                           placeholder="Escribe tu nombre" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="correo" class="form-label fw-semibold">Correo electrónico</label>
+                                    <input type="email" class="form-control" id="correo" name="correo"
+                                           placeholder="ejemplo@correo.com" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="asunto" class="form-label fw-semibold">Asunto</label>
+                                    <input type="text" class="form-control" id="asunto" name="asunto"
+                                           placeholder="Motivo de tu consulta" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                                              placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                </div>
+
+                                <div class="text-end">
+                                    <button type="submit" class="btn btn-jk px-4">
+                                        <i class="bi bi-send me-2"></i>Enviar mensaje
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ASIDE: INFORMACIÓN COMPLEMENTARIA -->
+        <aside class="aside-jk p-4 m-3 mx-0 rounded-3">
+            <h2 class="h4 titulo-aside mb-3">Información Complementaria</h2>
+            <p>
+                La implementación de herramientas digitales permite mejorar
+                la organización de los negocios y facilita el acceso a la
+                información necesaria para realizar las actividades comerciales.
+            </p>
+            <p class="fw-bold mb-2">Beneficios de nuestra propuesta:</p>
+            <ul class="mb-0">
+                <li>Mejor organización de la información.</li>
+                <li>Control de productos y existencias.</li>
+                <li>Registro ordenado de clientes y ventas.</li>
+                <li>Facilidad para consultar datos comerciales.</li>
+                <li>Apoyo en la administración del negocio.</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-jk text-white text-center py-4 mt-4">
+        <div class="container">
+            <p class="fw-bold mb-1">Sistema de Gestión Comercial JK</p>
+            <p class="mb-1">Desarrollado por: Jessica Kukush</p>
+            <p class="mb-1">Asignatura: Desarrollo de Aplicaciones Web</p>
+            <p class="mb-1">Universidad Estatal Amazónica</p>
+            <p class="mb-0 small opacity-75">© 2026 - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
